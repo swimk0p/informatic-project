@@ -1,4 +1,5 @@
 #include "cafe_app.hpp"
+//#include "db_export.hpp"
 
 // Главное меню приложения
 int main() {
@@ -57,12 +58,14 @@ int main() {
                 else if (role == 3) { // УПРАВЛЯЮЩИЙ
                     std::cout << "1. Управление персоналом (Добавить/Убрать)\n";
                     std::cout << "2. Зарегистрировать нового сотрудника\n";
-                    std::cout << "3. Выйти из аккаунта\n";
+                    std::cout << "3. экспорт базы данных\n";
+                    std::cout << "4. Выйти из аккаунта\n";
                     std::cout << "Действие: ";
                     int act; std::cin >> act;
                     if (act == 1) app.managePersonnel();
                     else if (act == 2) app.registerUser();
-                    else if (act == 3) app.logout();
+                    else if (act == 4) app.logout();
+                    //else if (act == 3) main_export();
                 }
             }
         }
